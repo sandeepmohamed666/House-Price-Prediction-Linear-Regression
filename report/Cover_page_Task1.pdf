@@ -1,0 +1,184 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Annots [ 5 0 R 6 0 R ]
+/Contents 7 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font 8 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057www\056maincrafts\056com)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 72 32.4 172.8 46.8 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+6 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (mailto\072hr\100maincrafts\056com)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 442.8 32.4 540 46.8 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+7 0 obj
+<<
+/Length 1777
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.121569 .227451 .372549 rg
+n 0 752.4 612 39.6 re f*
+.909804 .537255 .168627 rg
+n 0 747.36 612 5.04 re f*
+.121569 .227451 .372549 rg
+BT /F2 30 Tf 36 TL ET
+BT 1 0 0 1 72 666 Tm (MAINCRAFTS) Tj T* ET
+.909804 .537255 .168627 rg
+BT /F2 14 Tf 16.8 TL ET
+BT 1 0 0 1 74 644.4 Tm (T E C H N O L O G Y) Tj T* ET
+.121569 .227451 .372549 rg
+BT /F2 34 Tf 40.8 TL ET
+BT 1 0 0 1 72 504 Tm (House Price Predictor - Task 1) Tj T* ET
+.266667 .266667 .266667 rg
+BT /F1 15 Tf 18 TL ET
+BT 1 0 0 1 72 475.2 Tm (Build and Evaluate a Linear Regression Model) Tj T* ET
+BT 1 0 0 1 72 453.6 Tm (using the California Housing Dataset) Tj T* ET
+.909804 .537255 .168627 RG
+2.5 w
+n 72 432 m 187.2 432 l S
+.466667 .466667 .466667 rg
+BT /F1 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 72 381.6 Tm (SUBMITTED BY) Tj T* ET
+0 0 0 rg
+BT /F2 13 Tf 15.6 TL ET
+BT 1 0 0 1 180 381.6 Tm (Sandeep M) Tj T* ET
+.466667 .466667 .466667 rg
+BT /F1 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 72 355.68 Tm (INTERN ID) Tj T* ET
+0 0 0 rg
+BT /F2 13 Tf 15.6 TL ET
+BT 1 0 0 1 180 355.68 Tm (MT9086) Tj T* ET
+.466667 .466667 .466667 rg
+BT /F1 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 72 329.76 Tm (DOMAIN) Tj T* ET
+0 0 0 rg
+BT /F2 13 Tf 15.6 TL ET
+BT 1 0 0 1 180 329.76 Tm (Artificial Intelligence & Machine Learning \(AI/ML\)) Tj T* ET
+.466667 .466667 .466667 rg
+BT /F1 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 72 303.84 Tm (DATE) Tj T* ET
+0 0 0 rg
+BT /F2 13 Tf 15.6 TL ET
+BT 1 0 0 1 180 303.84 Tm (14 December 2026) Tj T* ET
+.933333 .94902 .968627 rg
+n 0 0 612 90 re f*
+.121569 .227451 .372549 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 72 56.16 Tm (MAINCRAFTS TECHNOLOGY) Tj T* ET
+BT /F1 10.5 Tf 12.6 TL ET
+.101961 .372549 .705882 rg
+BT 1 0 0 1 72 36 Tm (www.maincrafts.com) Tj T* ET
+BT 1 0 0 1 448.8285 36 Tm (hr@maincrafts.com) Tj T* ET
+Q
+ 
+
+endstream
+endobj
+8 0 obj
+<<
+/F1 9 0 R
+/F2 10 0 R
+/F3 11 0 R
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+11 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000113 00000 n 
+0000000162 00000 n 
+0000000375 00000 n 
+0000000551 00000 n 
+0000000720 00000 n 
+0000002549 00000 n 
+0000002602 00000 n 
+0000002709 00000 n 
+0000002822 00000 n 
+trailer
+<<
+/Size 12
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+2928
+%%EOF

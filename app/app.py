@@ -292,3 +292,9 @@ st.caption(
 st.caption(
     "California Housing Dataset | Linear Regression"
 )
+
+# ===========================================================================================================
+# Streamlit Command to run the app
+
+# streamlit run "D:\Maincrafts Technology\Artificial Intelligence & Machine Learning - Task 1\app\app.py"
+# ===========================================================================================================
